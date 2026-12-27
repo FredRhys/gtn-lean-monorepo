@@ -1,0 +1,10 @@
+name = "gtn-symmetry"
+version = "0.1.0"
+defaultTargets = ["gtn-symmetry"]
+
+[[lean_lib]]
+name = "GtnSymmetry"
+
+[[lean_exe]]
+name = "gtn-symmetry"
+root = "Main"
